@@ -1,0 +1,18 @@
+{
+  "examples_zh": [
+    "招投标数据 API 都有哪些接口？分别能查什么？",
+    "我想查中标信息，应该调用哪个接口？",
+    "帮我按关键词和地区搜一批招标公告，该用哪个接口、怎么传参？",
+    "查完搜索列表后，怎么拿到项目的结构化详情、正文和附件？",
+    "能帮我查拟在建项目吗？用哪个接口？",
+    "怎么把一段招标公告文本自动抽取成结构化字段？"
+  ],
+  "examples_en": [
+    "What endpoints does the bidding data API offer and what can each one query?",
+    "Which endpoint should I call to look up award results?",
+    "Help me search bidding notices by keyword and region — which endpoint and parameters?",
+    "After getting a search list, how do I fetch the structured detail, full text and attachments of a project?",
+    "Can I look up planned projects under construction? Which endpoint?",
+    "How do I extract structured fields automatically from a bidding announcement text?"
+  ]
+}

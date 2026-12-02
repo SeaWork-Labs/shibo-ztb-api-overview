@@ -1,0 +1,6 @@
+{
+  "display_name": "招投标数据 API 调用助手",
+  "display_name_en": "Bidding Data API Assistant",
+  "description_zh": "招投标数据 API 调用助手，覆盖招标、中标、采购意向、合同公告、项目详情与附件、拟在建项目、企业画像及自然语言查标等 20 个接口；按需求选择并串联接口、生成 UTF-8 JSON POST 请求体、解析响应与错误码，适合不熟悉 API 的用户快速完成招投标数据查询与接入。",
+  "description_en": "Assistant for the bidding data API, covering 20 endpoints for tender and award notices, procurement intentions, contract notices, project details and attachments, planned projects, company profiles and natural-language search; it selects and chains endpoints, builds UTF-8 JSON POST requests, and reads responses and error codes."
+}
